@@ -1,0 +1,9 @@
+dn: cn=developers,ou=IT,dc=empresa,dc=com
+objectClass: posixGroup
+cn: developers
+gidNumber: 5000
+
+dn: cn=support,ou=Soporte,dc=empresa,dc=com
+objectClass: posixGroup
+cn: support
+gidNumber: 5001

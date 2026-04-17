@@ -1,0 +1,13 @@
+dn: ou=IT,dc=empresa,dc=com
+objectClass: organizationalUnit
+ou: IT
+
+
+dn: ou=HR,dc=empresa,dc=com
+objectClass: organizationalUnit
+ou: HR
+
+
+dn: ou=Soporte,dc=empresa,dc=com
+objectClass: organizationalUnit
+ou: Soporte

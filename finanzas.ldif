@@ -1,0 +1,22 @@
+dn: ou=Finanzas,dc=empresa,dc=com
+objectClass: organizationalUnit
+ou: Finanzas
+
+dn: cn=finanzas,ou=Finanzas,dc=empresa,dc=com
+objectClass: posixGroup
+cn: finanzas
+gidNumber: 5002
+
+dn: uid=fin1,ou=Finanzas,dc=empresa,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Finance One
+sn: One
+uid: fin1
+uidNumber: 1004
+gidNumber: 5002
+homeDirectory: /home/fin1
+loginShell: /bin/bash
+userPassword: 12345
+
